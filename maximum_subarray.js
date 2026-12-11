@@ -1,4 +1,4 @@
-// function maximumSubarray(array) {
+// const maximumSubarray=(array) =>{
 //   if (array.length === 0) return [];
 
 //   let max = -Infinity;
@@ -25,7 +25,7 @@
 //   return result;
 // }
 
-function maximumSubarray(array) {
+const maximumSubarray = (array) => {
   if (array.length === 0) return [];
 
   let max = -Infinity;
@@ -48,10 +48,10 @@ function maximumSubarray(array) {
   }
 
   return result;
-}
+};
 
 // Can't return all tied maximum subarrays
-// function maximumSubarray(array) {
+// const maximumSubarray=(array) =>{
 //   if (array.length === 0) return [];
 
 //   let maxSum = array[0];
@@ -74,7 +74,6 @@ function maximumSubarray(array) {
 
 //   return array.slice(start, end + 1);
 // }
-
 
 console.log(maximumSubarray([-2, -1, -3, -4, -1, -2, -1, -5, -4])); // 4, -1, 2, 1
 // console.log(maximumSubarray([1, 2, 3, 4, 5])); // [[1, 2, 3, 4, 5]]

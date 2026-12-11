@@ -1,12 +1,12 @@
-function getConnections(city, connections) {
+const getConnections = (city, connections) => {
   for (const c of connections) {
     if (c.city === city) return c.connections;
   }
 
   return [];
-}
+};
 
-function hasPath(start, destination, connections, visited, path) {
+const hasPath = (start, destination, connections, visited, path) => {
   if (start === destination) {
     path.push(start);
     return true;
@@ -27,7 +27,7 @@ function hasPath(start, destination, connections, visited, path) {
 
   path.pop();
   return false;
-}
+};
 
 const connections = [
   {

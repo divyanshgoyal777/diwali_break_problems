@@ -1,4 +1,4 @@
-function detectEdge(row, col, pixel, bitmap, threshold) {
+const detectEdge = (row, col, pixel, bitmap, threshold) => {
   const isBottomInside = row + 1 < bitmap.length;
   const isRightInside = col + 1 < bitmap[row].length;
 
@@ -8,9 +8,9 @@ function detectEdge(row, col, pixel, bitmap, threshold) {
     isBottomInside && Math.abs(pixel - bitmap[row + 1][col]) > threshold;
 
   return isRightGreater || isBottomGreater ? 255 : 0;
-}
+};
 
-function edgeDetection(bitmap, threshold) {
+const edgeDetection = (bitmap, threshold) => {
   const newBitmap = [];
 
   for (let row = 0; row < bitmap.length; row++) {
@@ -24,7 +24,7 @@ function edgeDetection(bitmap, threshold) {
   }
 
   return newBitmap;
-}
+};
 
 const bitmap = [
   [20, 20, 20, 220, 220],

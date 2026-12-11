@@ -4,7 +4,7 @@
 // When the direction changes, the current element starts the new run.
 // Every run is kept, even if it has only one element.
 
-// function findRuns(array) {
+// const findRuns=(array) =>{
 //   const result = [];
 
 //   if (array.length === 0) {
@@ -42,7 +42,7 @@
 //   return result;
 // }
 
-function findRuns(array) {
+const findRuns = (array) => {
   if (array.length === 0) return [];
 
   const result = [];
@@ -66,7 +66,7 @@ function findRuns(array) {
   result.push(run);
 
   return result;
-}
+};
 
 console.log(findRuns([1, 2, 3, 4, 6, 4, 2, 1, 2, 3]));
 console.log(findRuns([5, 4, 3, 2, 1]));

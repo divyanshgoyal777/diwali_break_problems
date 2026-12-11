@@ -1,4 +1,4 @@
-function generate(array, generations, rules) {
+const generate = (array, generations, rules) => {
   if (generations === 0) return array;
 
   const newGeneration = [];
@@ -14,13 +14,13 @@ function generate(array, generations, rules) {
   }
 
   return generate(newGeneration, generations - 1, rules);
-}
+};
 
 const rules = {
-  "111": 0,
-  "110": 0,
-  "101": 0,
-  "100": 1,
+  111: 0,
+  110: 0,
+  101: 0,
+  100: 1,
   "011": 1,
   "010": 1,
   "001": 1,

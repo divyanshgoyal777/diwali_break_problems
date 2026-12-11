@@ -1,4 +1,4 @@
-function fill(row, col, bitmap, originalColor, newColor) {
+const fill = (row, col, bitmap, originalColor, newColor) => {
   if (
     row < 0 ||
     row >= bitmap.length ||
@@ -14,9 +14,9 @@ function fill(row, col, bitmap, originalColor, newColor) {
   fill(row + 1, col, bitmap, originalColor, newColor); // Down
   fill(row, col - 1, bitmap, originalColor, newColor); // Left
   fill(row, col + 1, bitmap, originalColor, newColor); // Right
-}
+};
 
-function floodFill(bitmap, sr, sc, newColor) {
+const floodFill = (bitmap, sr, sc, newColor) => {
   if (
     bitmap.length === 0 ||
     sr < 0 ||
@@ -42,7 +42,7 @@ function floodFill(bitmap, sr, sc, newColor) {
   fill(sr, sc, newBitmap, originalColor, newColor);
 
   return newBitmap;
-}
+};
 
 const bitmap = [
   [0, 0, 0, 0, 0, 0, 0],
